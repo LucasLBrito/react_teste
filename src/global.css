@@ -1,0 +1,13 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    font-family: 'Inter', sans-serif;
+    --cor-primaria: #007bff;
+    --cor-secundaria: #666;
+    --cor-terciaria: #333;
+    --cor-quaternaria: #fff;
+}
